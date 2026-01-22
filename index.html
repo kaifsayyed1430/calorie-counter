@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calorie Counter App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Calorie Counter</h2>
+
+    <h3>User Info</h3>
+    <input id="age" type="number" placeholder="Age">
+    <input id="height" type="number" placeholder="Height (cm)">
+    <input id="weight" type="number" placeholder="Weight (kg)">
+
+    <select id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+
+    <select id="goal">
+        <option value="loss">Weight Loss</option>
+        <option value="gain">Weight Gain</option>
+    </select>
+
+    <button onclick="calculateCalories()">Calculate</button>
+
+    <p id="result"></p>
+
+    <hr>
+
+    <h3>Add Food Calories</h3>
+    <input id="food" type="number" placeholder="Calories eaten">
+    <button onclick="addFood()">Add</button>
+
+    <p id="dailyTotal">Daily Total: 0</p>
+
+    <button onclick="saveDay()">Save Day to Week</button>
+
+    <p id="weekTotal">Weekly Total: 0</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
